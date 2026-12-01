@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Ícone DuoAlemão: avião visto de cima a subir para a direita, céu noturno -->
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16294d"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#ceu)"/>
+  <!-- rasto dourado -->
+  <path d="M86 430 Q 200 400 250 290" fill="none" stroke="#f5c451" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+  <g transform="translate(272 240) rotate(45) scale(0.78) translate(-256 -256)">
+    <path fill="#e8eef8" d="M256 64 C272 64 280 84 280 110 L280 210 L448 290 L448 322 L280 286 L280 384 L336 420 L336 444 L256 424 L176 444 L176 420 L232 384 L232 286 L64 322 L64 290 L232 210 L232 110 C232 84 240 64 256 64 Z"/>
+  </g>
+</svg>
