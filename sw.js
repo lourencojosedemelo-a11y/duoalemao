@@ -4,7 +4,7 @@
 // ⚠ IMPORTANTE: sempre que publicares uma versão nova, sobe o número em VERSAO.
 // É essa mudança que faz os telemóveis descarregarem a versão nova.
 
-const VERSAO = '0.1.0';
+const VERSAO = '0.2.0';
 const CACHE = `duoalemao-${VERSAO}`;
 
 // Ficheiros da app. As lições (content/…) são lidas de content/index.json,
@@ -21,7 +21,10 @@ const FICHEIROS = [
   './js/db.js',
   './js/install.js',
   './js/speech.js',
+  './js/srs.js',
+  './js/plano.js',
   './content/index.json',
+  './content/conselhos.json',
   './icons/icon.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',

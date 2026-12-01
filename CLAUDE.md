@@ -36,8 +36,14 @@ App web instalável (PWA) para aprender **alemão padrão (Hochdeutsch)** de A1 
 - Para passar de nível é preciso pelo menos 85% no teste final. Nunca se avança só por tempo de uso.
 - Estatísticas honestas: separar "palavras que sei mesmo" de "palavras vistas".
 
+## Objetivo principal: PASSAR O EXAME B2
+O foco é o exame (Goethe-Zertifikat B2 ou equivalente: Lesen, Hören, Schreiben, Sprechen).
+O vocabulário de aviação fica para depois. A app deve ser variada, dar conselhos e dizer
+se o utilizador está adiantado ou atrasado em relação à data do exame (`js/plano.js`).
+Os lembretes são feitos com um evento de calendário (.ics) e a app Atalhos, porque sem servidor não há push.
+
 ## Fases
 1. ✅ Estrutura, lição A1, modo de escrita, PWA instalável
-2. Repetição espaçada (Leitner, 6 caixas: 0, 1, 3, 7, 14 e 30 dias), ditado, tradução nos dois sentidos, estatísticas
-3. Falar (com alternativa no iPhone: ditado pelo teclado), teste de colocação, gamificação, mini-jogos, limite diário
-4. Offline completo, polimento, ~300 palavras A1, publicação final
+2. ✅ Repetição espaçada (`js/srs.js`), ditado, voo do dia, mini-jogo dos artigos, plano de voo, conselhos, ecrã do exame, limite diário, XP e dias seguidos, lembrete .ics
+3. Muito mais conteúdo A1 (~25 lições), frases e montar frases, tradução DE→PT, falar (no iPhone com o ditado do teclado), teste de colocação, medalhas
+4. Treino ao estilo do exame: Lesen (textos curtos), Schreiben (modelos e lista de verificação), Hören com áudio real, teste por nível com 85%
