@@ -1,0 +1,26 @@
+{
+  "_nota": "Conselhos do comandante. Um por dia aparece no início. 'tipo': exame | estudo | motivacao.",
+  "conselhos": [
+    { "tipo": "exame", "titulo": "O exame tem 4 partes", "texto": "O Goethe-Zertifikat B2 tem Lesen (ler), Hören (ouvir), Schreiben (escrever) e Sprechen (falar). Não chega saber palavras: treina as quatro." },
+    { "tipo": "exame", "titulo": "Hören: lê primeiro as perguntas", "texto": "Na parte de ouvir, usa o tempo antes do áudio para ler as perguntas. Assim sabes o que procurar." },
+    { "tipo": "exame", "titulo": "Schreiben: dá a tua opinião com estrutura", "texto": "Para um texto de opinião usa: <b lang=\"de\">Meiner Meinung nach …</b> / <b lang=\"de\">Einerseits …, andererseits …</b> / <b lang=\"de\">Zusammenfassend kann man sagen, dass …</b>" },
+    { "tipo": "exame", "titulo": "Schreiben: a mensagem formal", "texto": "Começa com <b lang=\"de\">Sehr geehrte Damen und Herren,</b> e acaba com <b lang=\"de\">Mit freundlichen Grüßen</b>. Usa sempre <b lang=\"de\">Sie</b>." },
+    { "tipo": "exame", "titulo": "Sprechen: é a pares", "texto": "Na parte oral falas com outro candidato: fazes uma apresentação curta e discutem. Frase útil: <b lang=\"de\">Ich bin der Meinung, dass …</b>" },
+    { "tipo": "exame", "titulo": "Sprechen: se não percebeste", "texto": "Não fiques calado. Diz: <b lang=\"de\">Könnten Sie das bitte wiederholen?</b> (Pode repetir, por favor?)" },
+    { "tipo": "exame", "titulo": "Lesen: não leias palavra a palavra", "texto": "Primeiro passa os olhos pelo texto todo para perceber o tema. Depois procura as respostas. Não precisas de perceber todas as palavras." },
+    { "tipo": "exame", "titulo": "Confirma o certificado", "texto": "A SWISS pede alemão B2, mas confirma junto da European Flight Academy que certificado aceitam (Goethe, telc, ÖSD…) antes de te inscreveres." },
+    { "tipo": "estudo", "titulo": "Pouco e todos os dias", "texto": "10 minutos todos os dias valem mais do que 1 hora ao domingo. A memória precisa de repetição espaçada." },
+    { "tipo": "estudo", "titulo": "Diz em voz alta", "texto": "Quando escreves uma palavra, diz-la em voz alta. Usas mais partes do cérebro e lembras-te melhor." },
+    { "tipo": "estudo", "titulo": "O artigo faz parte da palavra", "texto": "Não decores «Haus». Decora «das Haus». No exame, um artigo errado é um erro de gramática." },
+    { "tipo": "estudo", "titulo": "Ouve alemão a sério", "texto": "A voz do telemóvel ajuda, mas o exame usa pessoas reais. Experimenta o curso grátis «Nicos Weg» da Deutsche Welle (dw.com)." },
+    { "tipo": "estudo", "titulo": "Usa o que já sabes", "texto": "Inglês e francês ajudam muito: Haus/house, Familie/famille. Procura sempre estas pontes." },
+    { "tipo": "estudo", "titulo": "Erros são dados", "texto": "Cada erro mostra-te o que rever. A app traz de volta as palavras que falhas, no dia certo." },
+    { "tipo": "motivacao", "titulo": "Lisboa → Zurique", "texto": "Cada palavra dominada é um quilómetro da rota. Não precisas de voar depressa, precisas de não parar." },
+    { "tipo": "motivacao", "titulo": "Os pilotos treinam rotinas", "texto": "Um piloto faz a mesma check-list todos os dias. Esta é a tua check-list de alemão." }
+  ],
+  "regrasGenero": [
+    { "fim": ["ung", "heit", "keit", "schaft", "tät", "ion"], "genero": "f", "texto": "Palavras acabadas em -ung, -heit, -keit, -schaft, -tät ou -ion são sempre «die»." },
+    { "fim": ["chen", "lein"], "genero": "n", "texto": "Palavras acabadas em -chen ou -lein são sempre «das»." },
+    { "fim": ["ling", "ismus"], "genero": "m", "texto": "Palavras acabadas em -ling ou -ismus são «der»." }
+  ]
+}
