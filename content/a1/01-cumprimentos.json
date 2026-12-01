@@ -1,0 +1,34 @@
+{
+  "id": "a1-01",
+  "titulo": "Cumprimentos",
+  "nivel": "A1",
+  "gramatica": {
+    "titulo": "du ou Sie?",
+    "texto": "Em alemão há duas formas de tratar alguém. <b>du</b> é o «tu»: para amigos, família e jovens da tua idade. <b>Sie</b> é o «você / o senhor»: para adultos que não conheces, por exemplo no aeroporto ou numa entrevista de emprego. <b>Sie</b> escreve-se sempre com maiúscula."
+  },
+  "itens": [
+    { "id": "a1.hallo", "pt": "Olá", "de": "Hallo", "cognatos": { "en": "hello" }, "nota": "Serve para quase todas as situações." },
+    { "id": "a1.guten-morgen", "pt": "Bom dia (de manhã)", "de": "Guten Morgen", "cognatos": { "en": "good morning" } },
+    { "id": "a1.guten-tag", "pt": "Bom dia / Boa tarde (formal, durante o dia)", "de": "Guten Tag", "cognatos": { "en": "good day" } },
+    { "id": "a1.guten-abend", "pt": "Boa noite (ao chegar)", "de": "Guten Abend", "nota": "Usa-se ao chegar a algum lado à noite." },
+    { "id": "a1.gute-nacht", "pt": "Boa noite (ao ir dormir)", "de": "Gute Nacht", "cognatos": { "en": "good night" } },
+    { "id": "a1.tschuess", "pt": "Adeus / Xau (informal)", "de": "Tschüss", "alternativas": ["Tschüs"], "nota": "Também se escreve «Tschüs». As duas formas estão certas." },
+    { "id": "a1.auf-wiedersehen", "pt": "Adeus (formal)", "de": "Auf Wiedersehen", "nota": "À letra: «até voltar a ver». Ao telefone diz-se «Auf Wiederhören» («até voltar a ouvir»)." },
+    { "id": "a1.danke", "pt": "Obrigado / Obrigada", "de": "Danke", "alternativas": ["Danke schön", "Dankeschön"], "nota": "«Danke schön» é «muito obrigado»." },
+    { "id": "a1.bitte", "pt": "Por favor / De nada", "de": "Bitte", "nota": "A mesma palavra serve para «por favor» e «de nada». E «Bitte?» quer dizer «Desculpe, não percebi?»." },
+    { "id": "a1.ja", "pt": "Sim", "de": "Ja", "cognatos": { "en": "yeah" }, "nota": "Lê-se «iá»." },
+    { "id": "a1.nein", "pt": "Não", "de": "Nein", "nota": "Lê-se «nain». Em alemão, «ei» lê-se sempre «ai»." },
+    { "id": "a1.entschuldigung", "pt": "Desculpe / Com licença", "de": "Entschuldigung" },
+    { "id": "a1.wie-gehts", "pt": "Como estás?", "de": "Wie geht's?", "alternativas": ["Wie geht es dir?"], "nota": "À letra: «como vai?». Na forma formal: «Wie geht es Ihnen?»." },
+    { "id": "a1.gut-danke", "pt": "Bem, obrigado.", "de": "Gut, danke.", "alternativas": ["Danke, gut.", "Gut, danke schön."], "cognatos": { "en": "good" } },
+    { "id": "a1.ich-heisse", "pt": "Chamo-me Ana.", "de": "Ich heiße Ana.", "nota": "O ß lê-se como um «ss». Na Suíça nunca se usa ß: escreve-se «heisse»." },
+    { "id": "a1.woher", "pt": "De onde és?", "de": "Woher kommst du?", "nota": "À letra: «de onde vens tu?»." },
+    { "id": "a1.aus-portugal", "pt": "Sou de Portugal.", "de": "Ich komme aus Portugal.", "alternativas": ["Ich bin aus Portugal."], "nota": "À letra: «venho de Portugal»." }
+  ],
+  "bonusSuico": [
+    { "ch": "Grüezi", "pt": "Olá (formal)", "nota": "O cumprimento típico da Suíça alemã. «Grüezi mitenand» = olá a todos." },
+    { "ch": "Hoi / Sali", "pt": "Olá (informal)", "nota": "Entre amigos." },
+    { "ch": "Merci vilmal", "pt": "Muito obrigado", "nota": "Sim, «merci» como em francês. Os suíços usam-no muito." },
+    { "ch": "Uf Wiederluege", "pt": "Adeus (formal)", "nota": "O suíço-alemão não tem ortografia oficial, por isso vais ver esta expressão escrita de várias maneiras." }
+  ]
+}

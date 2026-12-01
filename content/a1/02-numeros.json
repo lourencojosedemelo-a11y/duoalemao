@@ -1,0 +1,27 @@
+{
+  "id": "a1-02",
+  "titulo": "Números 0 a 12",
+  "nivel": "A1",
+  "gramatica": {
+    "titulo": "Ler sem medo",
+    "texto": "Algumas regras de pronúncia que vais usar sempre: <b>ei</b> lê-se «ai» (drei = «drai»). <b>ie</b> lê-se «i» (vier = «fir»). <b>v</b> lê-se «f». <b>w</b> lê-se «v». <b>z</b> lê-se «ts» (zehn = «tsên»). Carrega no 🔊 para ouvir."
+  },
+  "itens": [
+    { "id": "a1.null", "pt": "0 (zero)", "de": "null", "cognatos": { "en": "null" } },
+    { "id": "a1.eins", "pt": "1 (um)", "de": "eins", "cognatos": { "en": "one", "fr": "un" }, "nota": "Ao contar diz-se «eins». Antes de um nome muda: «ein Haus» (uma casa)." },
+    { "id": "a1.zwei", "pt": "2 (dois)", "de": "zwei", "alternativas": ["zwo"], "cognatos": { "en": "two" }, "nota": "✈ Na aviação e ao telefone diz-se muitas vezes «zwo», para não confundir com «drei»." },
+    { "id": "a1.drei", "pt": "3 (três)", "de": "drei", "cognatos": { "en": "three", "fr": "trois" } },
+    { "id": "a1.vier", "pt": "4 (quatro)", "de": "vier", "cognatos": { "en": "four" }, "nota": "Lê-se «fir»." },
+    { "id": "a1.fuenf", "pt": "5 (cinco)", "de": "fünf", "cognatos": { "en": "five" }, "nota": "ü: diz «i» com os lábios em bico, como o «u» francês." },
+    { "id": "a1.sechs", "pt": "6 (seis)", "de": "sechs", "cognatos": { "en": "six", "fr": "six" }, "nota": "Lê-se mais ou menos «zéks»." },
+    { "id": "a1.sieben", "pt": "7 (sete)", "de": "sieben", "cognatos": { "en": "seven", "fr": "sept" }, "nota": "Lê-se «zíben»." },
+    { "id": "a1.acht", "pt": "8 (oito)", "de": "acht", "cognatos": { "en": "eight", "fr": "huit" }, "nota": "O «ch» é áspero, como quem limpa a garganta." },
+    { "id": "a1.neun", "pt": "9 (nove)", "de": "neun", "cognatos": { "en": "nine", "fr": "neuf" }, "nota": "«eu» lê-se «oi»: «nóin»." },
+    { "id": "a1.zehn", "pt": "10 (dez)", "de": "zehn", "cognatos": { "en": "ten" }, "nota": "Lê-se «tsên»." },
+    { "id": "a1.elf", "pt": "11 (onze)", "de": "elf", "cognatos": { "en": "eleven" } },
+    { "id": "a1.zwoelf", "pt": "12 (doze)", "de": "zwölf", "cognatos": { "en": "twelve" } }
+  ],
+  "bonusSuico": [
+    { "ch": "Franken (CHF)", "pt": "Franco suíço, a moeda da Suíça", "nota": "Em conversa informal também se ouve «Stutz».", "verificar": true }
+  ]
+}

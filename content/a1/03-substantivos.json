@@ -1,0 +1,31 @@
+{
+  "id": "a1-03",
+  "titulo": "der, die, das",
+  "nivel": "A1",
+  "gramatica": {
+    "titulo": "Três géneros",
+    "texto": "O alemão tem três géneros: masculino <b class=\"g-m\">der</b>, feminino <b class=\"g-f\">die</b> e neutro <b class=\"g-n\">das</b>. O género nem sempre faz sentido (<b class=\"g-n\">das</b> Mädchen, «a rapariga», é neutro!), por isso aprende cada palavra <b>sempre com o artigo</b>. Outra regra: todos os substantivos começam com maiúscula."
+  },
+  "itens": [
+    { "id": "a1.mann", "pt": "o homem", "de": "der Mann", "genero": "m", "plural": "die Männer", "cognatos": { "en": "man" } },
+    { "id": "a1.frau", "pt": "a mulher / a senhora", "de": "die Frau", "genero": "f", "plural": "die Frauen", "nota": "«Frau Müller» = Sra. Müller." },
+    { "id": "a1.kind", "pt": "a criança", "de": "das Kind", "genero": "n", "plural": "die Kinder", "cognatos": { "en": "kindergarten" } },
+    { "id": "a1.maedchen", "pt": "a rapariga", "de": "das Mädchen", "genero": "n", "plural": "die Mädchen", "nota": "É neutro! Todas as palavras acabadas em «-chen» são «das»." },
+    { "id": "a1.haus", "pt": "a casa", "de": "das Haus", "genero": "n", "plural": "die Häuser", "cognatos": { "en": "house" } },
+    { "id": "a1.wasser", "pt": "a água", "de": "das Wasser", "genero": "n", "cognatos": { "en": "water" }, "nota": "Em português é feminino, em alemão é neutro. O género não passa de uma língua para a outra." },
+    { "id": "a1.freund", "pt": "o amigo", "de": "der Freund", "genero": "m", "plural": "die Freunde", "cognatos": { "en": "friend" }, "nota": "A amiga: «die Freundin»." },
+    { "id": "a1.schule", "pt": "a escola", "de": "die Schule", "genero": "f", "plural": "die Schulen", "cognatos": { "en": "school", "fr": "école" } },
+    { "id": "a1.buch", "pt": "o livro", "de": "das Buch", "genero": "n", "plural": "die Bücher", "cognatos": { "en": "book" } },
+    { "id": "a1.stadt", "pt": "a cidade", "de": "die Stadt", "genero": "f", "plural": "die Städte" },
+    { "id": "a1.tag", "pt": "o dia", "de": "der Tag", "genero": "m", "plural": "die Tage", "cognatos": { "en": "day" } },
+    { "id": "a1.familie", "pt": "a família", "de": "die Familie", "genero": "f", "plural": "die Familien", "cognatos": { "en": "family", "fr": "famille" } },
+    { "id": "a1.name", "pt": "o nome", "de": "der Name", "genero": "m", "plural": "die Namen", "cognatos": { "en": "name", "fr": "nom" } },
+    { "id": "a1.auto", "pt": "o carro", "de": "das Auto", "genero": "n", "plural": "die Autos", "cognatos": { "fr": "auto" } },
+    { "id": "a1.flugzeug", "pt": "o avião", "de": "das Flugzeug", "genero": "n", "plural": "die Flugzeuge", "cognatos": { "en": "flight (Flug)" }, "nota": "Flug = voo, Zeug = coisa. À letra: «a coisa que voa»." },
+    { "id": "a1.pilot", "pt": "o piloto", "de": "der Pilot", "genero": "m", "plural": "die Piloten", "cognatos": { "en": "pilot", "fr": "pilote" }, "nota": "A piloto: «die Pilotin»." }
+  ],
+  "bonusSuico": [
+    { "ch": "das Velo", "pt": "a bicicleta", "nota": "Na Suíça diz-se «Velo», como em francês. Na Alemanha diz-se «das Fahrrad»." },
+    { "ch": "das Natel", "pt": "o telemóvel", "nota": "Palavra suíça. Na Alemanha diz-se «das Handy».", "verificar": true }
+  ]
+}
