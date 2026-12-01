@@ -1,0 +1,19 @@
+{
+  "versaoConteudo": 1,
+  "niveis": [
+    {
+      "id": "A1",
+      "escala": "Lisboa",
+      "codigo": "LIS",
+      "descricao": "Check-in: as primeiras palavras",
+      "licoes": [
+        { "id": "a1-01", "ficheiro": "a1/01-cumprimentos.json", "titulo": "Cumprimentos", "icone": "👋", "descricao": "Olá, adeus, obrigado e como te apresentas" },
+        { "id": "a1-02", "ficheiro": "a1/02-numeros.json", "titulo": "Números 0 a 12", "icone": "🔢", "descricao": "Contar até doze, como no rádio do avião" },
+        { "id": "a1-03", "ficheiro": "a1/03-substantivos.json", "titulo": "der, die, das", "icone": "🎨", "descricao": "As primeiras coisas, sempre com o artigo" }
+      ]
+    },
+    { "id": "A2", "escala": "Madrid", "codigo": "MAD", "descricao": "Primeira escala", "licoes": [] },
+    { "id": "B1", "escala": "Genebra", "codigo": "GVA", "descricao": "Já na Suíça", "licoes": [] },
+    { "id": "B2", "escala": "Zurique", "codigo": "ZRH", "descricao": "Destino final", "licoes": [] }
+  ]
+}
