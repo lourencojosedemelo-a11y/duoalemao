@@ -1,0 +1,317 @@
+/* styles.css — DuoAlemão. Pensado primeiro para telemóvel, sempre em modo escuro. */
+
+:root {
+  --fundo: #0b1220;
+  --superficie: #141d30;
+  --superficie-2: #1c2842;
+  --linha: #2a3858;
+  --texto: #e8eef8;
+  --suave: #9fb0c8;
+  --ceu: #4da3ff;
+  --ouro: #f5c451;
+  --certo: #3ccf8e;
+  --quase: #f5c451;
+  --errado: #ff6b6b;
+  /* Cores por género (iguais em toda a app) */
+  --der: #5aa9ff;  /* masculino: azul */
+  --die: #ff7a8a;  /* feminino: vermelho */
+  --das: #4fd18b;  /* neutro: verde */
+  --raio: 16px;
+  --sombra: 0 6px 24px rgb(0 0 0 / 0.35);
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 17px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  min-height: 100dvh;
+  /* Respeita o "notch" do iPhone */
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
+}
+
+#app {
+  max-width: 560px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2 { line-height: 1.2; margin: 0 0 0.5rem; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.15rem; margin-top: 1.2rem; }
+h2 small { display: block; font-weight: 400; font-size: 0.85rem; color: var(--suave); }
+
+button { font: inherit; color: inherit; cursor: pointer; }
+abbr { text-decoration: none; }
+
+.a-carregar { text-align: center; margin-top: 40vh; color: var(--suave); }
+
+.topo { padding: 1.2rem 1.2rem 0.4rem; }
+.topo .sub { margin: 0; color: var(--suave); font-size: 0.9rem; }
+
+.conteudo {
+  flex: 1;
+  padding: 0.8rem 1.2rem calc(6rem + env(safe-area-inset-bottom));
+}
+
+.pequeno { font-size: 0.85rem; color: var(--suave); }
+.etiqueta { margin: 0 0 0.4rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--suave); }
+.grande { font-size: 1.7rem; font-weight: 700; margin: 0.2rem 0; }
+.linha { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; margin-top: 0.8rem; }
+
+/* ---------- Cores por género ---------- */
+.g-m { color: var(--der); }
+.g-f { color: var(--die); }
+.g-n { color: var(--das); }
+.artigo { font-weight: 800; }
+.genero { margin: 0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; }
+
+/* ---------- Botões ---------- */
+.btn {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.85rem 1.3rem;
+  font-weight: 700;
+  background: var(--superficie-2);
+  transition: transform 0.08s ease, filter 0.15s ease;
+}
+.btn:active { transform: scale(0.97); }
+.btn.principal { background: var(--ceu); color: #04122a; flex: 1; }
+.btn.fantasma { background: transparent; border: 1px solid var(--linha); }
+.btn.pequeno { padding: 0.5rem 0.9rem; font-size: 0.9rem; }
+.conteudo > .btn.principal { width: 100%; margin-top: 1rem; }
+.btn-ouvir {
+  border: 1px solid var(--linha);
+  background: var(--superficie-2);
+  border-radius: 999px;
+  padding: 0.6rem 1rem;
+}
+.btn-icone { background: none; border: 0; font-size: 1.3rem; padding: 0.4rem 0.6rem; color: var(--suave); }
+
+:focus-visible { outline: 3px solid var(--ouro); outline-offset: 2px; }
+
+/* ---------- Cartões ---------- */
+.cartao {
+  background: var(--superficie);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  padding: 1.1rem;
+  margin: 0.8rem 0;
+}
+.cartao h2 { margin-top: 0; }
+.cartao-aviso {
+  background: linear-gradient(135deg, #1b2c4f, #172238);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  padding: 0.9rem 1rem;
+  margin: 0.8rem 0;
+  font-size: 0.95rem;
+}
+.cartao-aviso .linha { margin-top: 0.6rem; }
+.verificar {
+  margin-top: 0.7rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 10px;
+  background: rgb(245 196 81 / 0.12);
+  color: var(--ouro);
+  font-size: 0.85rem;
+}
+
+/* ---------- Rota Lisboa → Zurique ---------- */
+.rota {
+  list-style: none;
+  padding: 0.9rem 0.6rem;
+  margin: 0.4rem 0 0;
+  display: flex;
+  align-items: center;
+  background: var(--superficie);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+}
+.escala { display: flex; flex-direction: column; align-items: center; min-width: 3.5rem; color: var(--suave); }
+.escala .codigo { font-weight: 800; letter-spacing: 0.05em; font-size: 1rem; }
+.escala .nivel { font-size: 0.75rem; }
+.escala .cidade { font-size: 0.7rem; }
+.escala.atual { color: var(--ouro); }
+.troco { flex: 1; border-top: 2px dashed var(--linha); margin: 0 0.2rem; height: 0; }
+
+/* ---------- Lista de lições ---------- */
+.lista-licoes { display: grid; gap: 0.7rem; }
+.licao {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  text-align: left;
+  background: var(--superficie);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  padding: 0.9rem 1rem;
+  transition: transform 0.08s ease, border-color 0.2s;
+}
+.licao:active { transform: scale(0.98); }
+.licao:hover { border-color: var(--ceu); }
+.licao .icone { font-size: 1.7rem; }
+.licao .texto { flex: 1; display: flex; flex-direction: column; }
+.licao small { color: var(--suave); font-size: 0.85rem; }
+.licao .estado { margin-top: 0.2rem; color: var(--ceu); }
+.licao.feita .estado { color: var(--certo); }
+.licao .seta { font-size: 1.6rem; color: var(--suave); }
+
+/* ---------- Lição ---------- */
+.barra-licao {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.8rem 1rem 0.2rem;
+}
+.progresso {
+  position: relative;
+  flex: 1;
+  height: 10px;
+  background: var(--superficie-2);
+  border-radius: 999px;
+}
+.progresso > div {
+  height: 100%;
+  background: linear-gradient(90deg, var(--ceu), var(--ouro));
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+.progresso .aviao {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -55%);
+  font-size: 1rem;
+  transition: left 0.4s ease;
+}
+
+.licao-corpo { animation: entrar 0.25s ease; }
+@keyframes entrar { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+.palavra { text-align: center; padding: 1.6rem 1.1rem; }
+.palavra .de.grande { font-size: 2.1rem; }
+.palavra .pt { font-size: 1.15rem; color: var(--suave); margin: 0.6rem 0; }
+.plural { margin: 0.2rem 0; font-size: 0.9rem; color: var(--suave); }
+.nota { font-size: 0.92rem; color: var(--texto); background: var(--superficie-2); border-radius: 10px; padding: 0.6rem 0.8rem; text-align: left; }
+.cognatos { margin: 0.6rem 0; font-size: 0.9rem; color: var(--suave); }
+.cognato { display: inline-block; margin: 0.15rem; padding: 0.15rem 0.55rem; background: var(--superficie-2); border-radius: 999px; color: var(--texto); }
+.cognato abbr { font-size: 0.7rem; font-weight: 800; color: var(--suave); margin-right: 0.2rem; }
+.palavra .btn-ouvir { margin-top: 0.6rem; }
+
+.gramatica p:last-child { margin-bottom: 0; }
+
+/* Escrita */
+.escrever .pt.grande { font-size: 1.5rem; }
+.dica { margin: 0 0 0.6rem; color: var(--suave); font-size: 0.9rem; }
+.campo {
+  width: 100%;
+  font-size: 1.3rem;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  border: 2px solid var(--linha);
+  background: var(--superficie);
+  color: var(--texto);
+  margin-top: 0.4rem;
+}
+.campo:focus { outline: none; border-color: var(--ceu); }
+.campo.certo { border-color: var(--certo); }
+.campo.quase { border-color: var(--quase); }
+.campo.errado { border-color: var(--errado); }
+
+.teclas { display: flex; gap: 0.5rem; margin-top: 0.6rem; }
+.tecla {
+  flex: 1;
+  border: 1px solid var(--linha);
+  background: var(--superficie-2);
+  border-radius: 10px;
+  padding: 0.6rem 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.tecla.ativo { border-color: var(--ceu); color: var(--ceu); }
+
+.feedback {
+  margin-top: 0.9rem;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  animation: entrar 0.2s ease;
+}
+.feedback > b:first-child { font-size: 1.15rem; }
+.feedback p { margin: 0.5rem 0 0; }
+.feedback.certo { background: rgb(60 207 142 / 0.13); border: 1px solid rgb(60 207 142 / 0.4); }
+.feedback.quase { background: rgb(245 196 81 / 0.12); border: 1px solid rgb(245 196 81 / 0.4); }
+.feedback.errado { background: rgb(255 107 107 / 0.12); border: 1px solid rgb(255 107 107 / 0.4); }
+
+.diff { font-size: 1.25rem; font-family: ui-monospace, "Cascadia Mono", Menlo, monospace; letter-spacing: 0.02em; }
+.diff del, .legenda del { color: var(--errado); text-decoration: line-through; text-decoration-thickness: 2px; }
+.diff ins, .legenda ins { color: var(--certo); text-decoration: underline; text-decoration-thickness: 2px; background: rgb(60 207 142 / 0.15); }
+.legenda { font-size: 0.75rem; color: var(--suave); }
+.legenda ins, .legenda del { margin-right: 0.6rem; }
+
+/* Fim da lição */
+.fim { text-align: center; }
+.numeros { list-style: none; padding: 0; margin: 0.8rem 0; display: grid; gap: 0.3rem; }
+.numeros b { color: var(--ouro); font-size: 1.2rem; }
+.suico .de { font-size: 1.3rem; font-weight: 700; margin: 0; }
+.suico .pt { color: var(--suave); margin: 0.2rem 0 0.4rem; }
+.ch { display: inline-block; background: #d52b1e; color: #fff; font-size: 0.7rem; font-weight: 800; padding: 0.15rem 0.4rem; border-radius: 4px; vertical-align: middle; }
+
+/* Definições */
+.passos { padding-left: 1.2rem; }
+.passos li { margin: 0.3rem 0; }
+
+/* ---------- Navegação de baixo ---------- */
+.nav {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem calc(0.5rem + env(safe-area-inset-bottom));
+  background: rgb(11 18 32 / 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: 1px solid var(--linha);
+}
+.nav button {
+  flex: 0 1 180px;
+  background: none;
+  border: 0;
+  border-radius: 12px;
+  padding: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--suave);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.nav button span { font-size: 1.3rem; }
+.nav button.ativo { color: var(--texto); background: var(--superficie-2); }
+
+/* ---------- Aviso flutuante ---------- */
+#toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(5.5rem + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(92vw, 520px);
+  background: var(--superficie-2);
+  border: 1px solid var(--linha);
+  box-shadow: var(--sombra);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  z-index: 10;
+  animation: entrar 0.2s ease;
+}
+
+/* Quem pede menos movimento no sistema não vê animações */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
