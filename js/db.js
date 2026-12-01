@@ -55,8 +55,10 @@ export async function marcarVista(id) {
  * Regista uma tentativa.
  * tentativa = { t: Date.now(), modo: 'escrita', sentido: 'pt-de', resultado: 'certo'|'quase'|'errado' }
  */
-export async function registarTentativa(id, tentativa) {
+export async function registarTentativa(id, tentativa, alterar = null) {
   const ficha = (await lerPalavra(id)) || { id, primeiraVez: tentativa.t, tentativas: [] };
+  // alterar(ficha) devolve campos novos (por exemplo a caixa da repetição espaçada)
+  if (alterar) Object.assign(ficha, alterar(ficha));
   ficha.tentativas.push(tentativa);
   if (ficha.tentativas.length > MAX_TENTATIVAS) ficha.tentativas = ficha.tentativas.slice(-MAX_TENTATIVAS);
   await guardarPalavra(ficha);

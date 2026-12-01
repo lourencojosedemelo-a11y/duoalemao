@@ -23,6 +23,22 @@ export async function carregarLicao(ficheiro) {
   return licao;
 }
 
+/** Conselhos do comandante e regras de género. */
+export const carregarConselhos = () => lerJSON('./content/conselhos.json');
+
+/** Todas as palavras de todas as lições: Map id → item (com o id da lição). */
+export async function todosItens() {
+  const indice = await carregarIndice();
+  const mapa = new Map();
+  for (const nivel of indice.niveis) {
+    for (const l of nivel.licoes) {
+      const licao = await carregarLicao(l.ficheiro);
+      for (const item of licao.itens) mapa.set(item.id, { ...item, licao: l.id });
+    }
+  }
+  return mapa;
+}
+
 /** Encontra a informação de uma lição no índice. */
 export async function infoLicao(id) {
   const indice = await carregarIndice();

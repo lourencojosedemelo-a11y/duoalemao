@@ -16,30 +16,65 @@ export async function exportarProgresso() {
   };
   const texto = JSON.stringify(dados, null, 2);
   const nome = `duoalemao-progresso-${new Date().toISOString().slice(0, 10)}.json`;
-  const ficheiro = new File([texto], nome, { type: 'application/json' });
+  const r = await entregarFicheiro(new File([texto], nome, { type: 'application/json' }), 'Cópia de segurança DuoAlemão');
+  if (r === 'ok') await guardarMeta('ultimaCopia', Date.now());
+  return r;
+}
 
-  // No iPhone, a folha "Partilhar" deixa escolher "Guardar em Ficheiros".
+/**
+ * Entrega um ficheiro ao utilizador. No iPhone usa a folha "Partilhar"
+ * (dá para "Guardar em Ficheiros" ou abrir no Calendário). Nos outros, descarrega.
+ */
+export async function entregarFicheiro(ficheiro, titulo) {
   if (eIOS() && navigator.canShare && navigator.canShare({ files: [ficheiro] })) {
     try {
-      await navigator.share({ files: [ficheiro], title: 'Cópia de segurança DuoAlemão' });
-      await guardarMeta('ultimaCopia', Date.now());
+      await navigator.share({ files: [ficheiro], title: titulo });
       return 'ok';
     } catch (e) {
       if (e.name === 'AbortError') return 'cancelado';
       // se falhar por outro motivo, tenta a descarga normal em baixo
     }
   }
-
   const url = URL.createObjectURL(ficheiro);
   const a = document.createElement('a');
   a.href = url;
-  a.download = nome;
+  a.download = ficheiro.name;
   document.body.appendChild(a);
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
-  await guardarMeta('ultimaCopia', Date.now());
   return 'ok';
+}
+
+/** Evento diário de calendário (.ics) para lembrar o voo do dia. hora = 'HH:MM'. */
+export function criarLembreteICS(hora, minutos, urlApp) {
+  const [h, m] = hora.split(':').map(Number);
+  const hoje = new Date();
+  const p = (n) => String(n).padStart(2, '0');
+  const data = `${hoje.getFullYear()}${p(hoje.getMonth() + 1)}${p(hoje.getDate())}`;
+  const carimbo = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+  const linhas = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//DuoAlemao//PT',
+    'BEGIN:VEVENT',
+    `UID:duoalemao-voo-diario-${Date.now()}@duoalemao`,
+    `DTSTAMP:${carimbo}`,
+    `DTSTART:${data}T${p(h)}${p(m)}00`,
+    `DURATION:PT${minutos}M`,
+    'RRULE:FREQ=DAILY',
+    `SUMMARY:✈ DuoAlemão: voo do dia (${minutos} min)`,
+    `DESCRIPTION:Abre a app DuoAlemão: ${urlApp}`,
+    `URL:${urlApp}`,
+    'BEGIN:VALARM',
+    'ACTION:DISPLAY',
+    'DESCRIPTION:Hora do voo de alemão ✈',
+    'TRIGGER:PT0M',
+    'END:VALARM',
+    'END:VEVENT',
+    'END:VCALENDAR',
+  ];
+  return new File([linhas.join('\r\n')], 'duoalemao-lembrete.ics', { type: 'text/calendar' });
 }
 
 /** Lê um ficheiro escolhido pelo utilizador e valida-o. Lança erro se for inválido. */
