@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testes · DuoAlemão</title>
+  <style>
+    body { background: #0b1220; color: #e8eef8; font: 15px/1.5 ui-monospace, Menlo, monospace; padding: 1rem; }
+    .ok { color: #3ccf8e; } .falha { color: #ff6b6b; }
+    pre { white-space: pre-wrap; margin: 0; }
+  </style>
+</head>
+<body>
+  <h1>Testes</h1>
+  <div id="saida"></div>
+  <script type="module">
+    import { correrTodos } from './harness.js';
+    import './check.test.js';
+    const saida = document.getElementById('saida');
+    correrTodos((linha, passou) => {
+      const p = document.createElement('pre');
+      p.className = passou ? 'ok' : 'falha';
+      p.textContent = linha;
+      saida.appendChild(p);
+    });
+  </script>
+</body>
+</html>
